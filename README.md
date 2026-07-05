@@ -6,7 +6,6 @@
 
 ## 📋 Table of Contents
 
-- [Dashboard Preview](#-dashboard-preview)
 - [Dashboards Overview](#-dashboards-overview)
 - [Data Model](#️-data-model)
 - [Key Metrics at a Glance](#-key-metrics-at-a-glance)
@@ -18,31 +17,6 @@
 
 ---
 
-## 🖼️ Dashboard Preview
-
-### 🏠 1 · SwiftRoute Logistics — Main Dashboard
-
-> Central overview with KPI cards (Total Orders, On-Time Rate, CSAT%, Avg Delivery Time) and mini previews of all 3 sub-dashboards — Hubs, Drivers, and Vehicles.
-
----
-
-### 🧑‍✈️ 2 · Drivers Overview
-
-> Driver-level performance analysis — Experience vs Ratings scatter plot, delay rankings, and individual driver profile with monthly delivery trend.
-
----
-
-### 🏭 3 · Hubs Overview
-
-> Hub capacity vs orders processed comparison, hub performance rankings, and day-wise processing time heatmap across all 6 Texas hubs.
-
----
-
-### 🚛 4 · Vehicles Overview
-
-> Fleet health dashboard — Vehicle Status donut chart, Vehicle Age vs Breakdown scatter, orders by vehicle model, and breakdown by vehicle type.
-
----
 
 ## 📊 Dashboards Overview
 
@@ -246,5 +220,4 @@ Swiftroute-Logistics/
 **Roshan Kumar**
 B.Tech Mechanical Engineering · MANIT Bhopal (NIT Bhopal)
 📌 Data Analytics & Power BI Portfolio Project
-
 
